@@ -14,6 +14,10 @@ Recruitment Room exists to make player evaluation easier, more consistent, and m
 
 Scouting decisions often depend on scattered spreadsheets, manual comparisons, and inconsistent reporting. Recruitment Room is intended to bring those workflows into one place with a simple interface, transparent analysis, and room to scale over time.
 
+## New Here? Start Here
+
+New to the project, GitHub, or coding in general? The [Getting Started guide](docs/getting_started.md) takes you from zero to your first contribution — creating a GitHub account, installing the tools, running the app on your own machine, and opening your first pull request. It covers both a beginner-friendly **GitHub Desktop (point-and-click)** track and a **command-line** track, so you can follow whichever suits you. No prior experience required.
+
 ## High-Level Roadmap
 
 The project roadmap starts with foundations such as CSV upload, filtering, tables, and basic visualizations. It then expands into analytics, scouting intelligence, and automation. See the full plan in [docs/roadmap.md](docs/roadmap.md).
@@ -24,6 +28,7 @@ Contributions should stay small, focused, and easy to review. Start by reviewing
 
 ## Documentation
 
+- [Getting Started (beginner guide)](docs/getting_started.md)
 - [Architecture](docs/architecture.md)
 - [Setup](docs/setup.md)
 - [Roadmap](docs/roadmap.md)
